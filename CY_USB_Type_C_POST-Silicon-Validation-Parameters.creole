@@ -1,0 +1,75 @@
+*These are the parameters I am involving in current company for post silicon validation
+
+
+# block_currents
+# BOD ( Brown Out Detect)
+# boot_time_after_fw_write
+# BTP (Break The Part)
+# check_sum_copy
+# comparator Related
+# comparator_High_detect
+# comparator_settling_time
+# data_read_write
+# Duty_cycle
+# Eye_diagram
+# firmware_writing
+# flash_time
+# gate_driver
+# high_low
+# hysteresis
+# IDDD on Gate
+# IMO_current
+# IMO_resolution
+# ioh
+# Itotal
+# Jitter
+# LFPS (Low Frequency Periodic Signalling)
+# ndaC
+# NDAC_PDAC
+# OTP (Over Temperature Protection)
+# OVP (Over Voltage Protection)
+# OCP (Over Current Protection)
+# OV (Over Voltage)
+# UV (UnderVoltage)
+# pdac_ndac
+# PGDO
+# PGDO_rpd
+# POR (Power On Reset)
+# positive_negative_widrth
+# pulse width
+# PWM (Pulse width Modulation)
+# PWM_Frequency_meas
+# PWM_RAMP_TIME
+# ramux
+# REGISTER READING
+# Resolution
+# RISE TIME FALL TIME
+# RISE TIME FALL TIME(2)
+# Rise_fall_time
+# Rtrip
+# rx_dc_filter
+# rx_filter
+# SCP ( short Circuit Protection)
+# RCP (Reverse Current Protection)
+# scp_delay
+# sleep_deepsleep_delay
+# sso 50pF
+# SSO_1.8,1.2
+# sso_data_sorting
+# sso_Noise
+# sso_waveform_capture
+# stress
+# temp_on_die
+# ton
+# Trx Filter
+# tx 
+# TX RX
+# v_detect
+# v_native
+# VBUS_C_control_delay
+# vih_vil
+# V-native
+# Voltage_doubler
+# voltahe_meas
+# Vpeak
+# zcd (Zero Cross Detection)
